@@ -1,5 +1,5 @@
 <?php
-$conn = mysqli_connect("localhost", "root", "", "ujian");
+$conn = mysqli_connect("localhost", "pikrul", "123", "ujian");
 
 if (!$conn) {
     die("Koneksi database gagal: " . mysqli_connect_error());
